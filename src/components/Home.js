@@ -37,6 +37,8 @@ import poster3 from "../assets/poster3.jpg";
 import poster4 from "../assets/poster4.jpg";
 import poster5 from "../assets/poster5.jpg";
 import poster6 from "../assets/poster6.jpg";
+import poster7 from "../assets/poster7.jpg";
+import poster8 from "../assets/poster8.jpg";
 
 function Home() {
   useLanguageSync();
@@ -299,6 +301,150 @@ const safariPackages = [
       "Personal spending money for additional purchases.",
     ],
     image: poster6,
+    bookingPhone: "254112277671",
+  },
+
+    // 7. 3-DAY LAKE NAKURU, NAIVASHA & ELEMENTAITA SAFARI
+  {
+    id: "nakuru-naivasha-elementaita",
+    title: "3-Day Lake Nakuru, Naivasha & Elementaita Safari",
+    location: "Lake Nakuru, Lake Naivasha & Lake Elementaita, Kenya",
+    duration: "3 Days / 2 Nights",
+    departure: "Daily Departures · Nairobi",
+    prices: {
+      citizens: "Contact Us",
+      nonResidents: "Contact Us",
+    },
+    accommodation:
+      "2 nights in safari lodge or tented camp accommodation, depending on availability and selected package.",
+    description:
+      "Discover three of Kenya's beautiful Rift Valley lakes on an unforgettable 3-day safari. Explore Lake Nakuru National Park, famous for its wildlife and birdlife, enjoy the scenic beauty of Lake Naivasha and experience the peaceful landscapes surrounding Lake Elementaita. Enjoy game drives, nature experiences and breathtaking views across the Great Rift Valley.",
+    activities: [
+      "DAY 1 — NAIROBI TO LAKE NAKURU",
+      "Morning departure from Nairobi towards the Great Rift Valley.",
+      "Enjoy scenic stops along the Great Rift Valley viewpoint.",
+      "Arrive at Lake Nakuru National Park and proceed for a game drive.",
+      "Explore the park in search of rhinos, giraffes, buffaloes, zebras and other wildlife.",
+      "Enjoy bird watching and the beautiful landscapes around Lake Nakuru.",
+      "Dinner and overnight stay at your selected accommodation.",
+      "DAY 2 — LAKE NAKURU TO LAKE NAIVASHA",
+      "Breakfast at the lodge or camp.",
+      "Optional early morning game drive at Lake Nakuru, depending on the itinerary.",
+      "Depart for Lake Naivasha through the scenic Rift Valley.",
+      "Enjoy the beautiful lakeside environment and surrounding landscapes.",
+      "Optional boat ride on Lake Naivasha to enjoy the lake and observe wildlife.",
+      "Optional guided nature walk at Crescent Island, subject to availability and applicable fees.",
+      "Dinner and overnight stay near Lake Naivasha.",
+      "DAY 3 — LAKE ELEMENTAITA AND RETURN TO NAIROBI",
+      "Breakfast and departure towards Lake Elementaita.",
+      "Enjoy sightseeing and photography around Lake Elementaita.",
+      "Experience the peaceful scenery and birdlife around the lake.",
+      "Enjoy a relaxed stop before beginning the return journey.",
+      "Drive back to Nairobi, arriving in the afternoon or evening depending on road conditions.",
+    ],
+    included: [
+      "Transport in a safari vehicle.",
+      "Two nights of accommodation.",
+      "Meals as specified in the final itinerary.",
+      "Services of a professional safari driver-guide.",
+      "Game drives as specified in the itinerary.",
+    ],
+    excluded: [
+      "Park entrance fees unless specifically included in the quotation.",
+      "Boat rides and optional activities.",
+      "Drinks, tips and gratuities.",
+      "Personal expenses and other items not listed under inclusions.",
+    ],
+    whatToCarry: [
+      "Comfortable safari clothing.",
+      "Sunscreen, sunglasses and a hat.",
+      "Camera or phone for photography.",
+      "Personal toiletries and travel essentials.",
+      "Binoculars for bird watching.",
+    ],
+    image: poster7,
+    bookingPhone: "254112277671",
+  },
+
+  // 8. 6-DAY MAASAI MARA SAFARI
+  {
+    id: "six-day-maasai-mara",
+    title: "6-Day Maasai Mara Wildlife Safari",
+    location: "Maasai Mara National Reserve, Kenya",
+    duration: "6 Days / 5 Nights",
+    departure: "Daily Departures · Nairobi",
+    prices: {
+      citizens: "Contact Us",
+      nonResidents: "Contact Us",
+    },
+    accommodation:
+      "Five nights in selected safari lodges or luxury tented camps, depending on your preferred package.",
+    description:
+      "Experience the magic of the legendary Maasai Mara on an immersive 6-day wildlife safari. Explore the vast savannah plains, enjoy multiple game drives and search for the Big Five in one of Africa's most celebrated wildlife destinations. During the Great Migration season, witness the spectacular movement of wildebeest and zebras across the Mara ecosystem.",
+    activities: [
+      "DAY 1 — NAIROBI TO MAASAI MARA",
+      "Morning departure from Nairobi towards the Maasai Mara.",
+      "Enjoy scenic views and stops along the Great Rift Valley.",
+      "Arrive at the reserve and check in at your selected accommodation.",
+      "Afternoon game drive to begin exploring the Mara wilderness.",
+      "Dinner and overnight stay at the lodge or camp.",
+      "DAY 2 — FULL-DAY MAASAI MARA GAME DRIVE",
+      "Early morning breakfast.",
+      "Set out for an exciting game drive across the Mara plains.",
+      "Search for lions, elephants, leopards, buffaloes and rhinos.",
+      "Explore wildlife-rich areas and enjoy bird watching.",
+      "Picnic lunch in the reserve, subject to the itinerary.",
+      "Continue exploring the reserve before returning to camp.",
+      "Dinner and overnight stay.",
+      "DAY 3 — MAASAI MARA WILDLIFE EXPERIENCE",
+      "Early morning game drive to experience the Mara at sunrise.",
+      "Explore different wildlife viewing areas with your driver-guide.",
+      "Look out for cheetahs, giraffes, zebras, wildebeest and other wildlife.",
+      "Return for breakfast or enjoy a full-day game drive with picnic lunch.",
+      "Afternoon relaxation at the camp or lodge.",
+      "Dinner and overnight stay.",
+      "DAY 4 — GREAT MIGRATION AND MARA EXPLORATION",
+      "Breakfast and departure for another wildlife adventure.",
+      "Explore migration routes and wildlife-rich areas, depending on the season.",
+      "During migration season, search for wildebeest herds and possible river crossing activity.",
+      "Enjoy photography and bird watching.",
+      "Return to accommodation for dinner and overnight stay.",
+      "DAY 5 — EXTENDED MAASAI MARA SAFARI",
+      "Early morning game drive in search of wildlife.",
+      "Explore different sections of the reserve.",
+      "Enjoy opportunities to observe predators and other wildlife in their natural habitat.",
+      "Optional Maasai cultural village visit at an additional cost.",
+      "Optional hot-air balloon safari at an additional cost and subject to availability.",
+      "Dinner and overnight stay.",
+      "DAY 6 — MAASAI MARA TO NAIROBI",
+      "Breakfast at the camp or lodge.",
+      "Optional morning game drive depending on departure arrangements.",
+      "Check out and begin the return journey to Nairobi.",
+      "Enjoy scenic views along the way.",
+      "Arrive in Nairobi in the afternoon or evening depending on road conditions.",
+    ],
+    included: [
+      "Round-trip transport from Nairobi in a safari vehicle.",
+      "Five nights of accommodation.",
+      "Meals as specified in the selected package.",
+      "Services of a professional safari driver-guide.",
+      "Game drives as outlined in the itinerary.",
+    ],
+    excluded: [
+      "Maasai Mara National Reserve entrance fees unless specifically included.",
+      "Hot-air balloon safari.",
+      "Optional Maasai cultural village visits.",
+      "Tips, gratuities and personal expenses.",
+      "Drinks and other items not listed under inclusions.",
+    ],
+    whatToCarry: [
+      "Comfortable safari clothing in neutral colours.",
+      "Warm clothing for early morning game drives.",
+      "Sunscreen, sunglasses and a hat.",
+      "Camera, extra batteries and binoculars.",
+      "Personal toiletries and travel documents.",
+    ],
+    image: poster8,
     bookingPhone: "254112277671",
   },
 ];
@@ -800,20 +946,20 @@ useEffect(() => {
       <div className="mx-auto mt-6 h-px w-16 bg-gradient-to-r from-transparent via-[#b98220] to-transparent" />
     </div>
 
-    {/* SAFARI PACKAGE CARDS */}
+    {/* PACKAGE COLLECTION */}
     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
       {safariPackages.map((safari, index) => {
         const safariTitle = safari.titleKey
           ? t(safari.titleKey)
-          : safari.title;
+          : safari.title || "Safari Experience";
 
         const safariLocation = safari.locationKey
           ? t(safari.locationKey)
-          : safari.location;
+          : safari.location || "Kenya";
 
         const safariDuration = safari.durationKey
           ? t(safari.durationKey)
-          : safari.duration;
+          : safari.duration || "Duration on request";
 
         const safariDeparture = safari.departureKey
           ? t(safari.departureKey)
@@ -835,6 +981,9 @@ useEffect(() => {
           ? safari.excludedKeys.map((key) => t(key))
           : safari.excluded || [];
 
+        const whatToCarry = safari.whatToCarry || [];
+
+        // All eight package posters
         const safariPosters = [
           poster1,
           poster2,
@@ -842,9 +991,13 @@ useEffect(() => {
           poster4,
           poster5,
           poster6,
+          poster7,
+          poster8,
         ];
 
-        const safariPoster = safariPosters[index] || poster1;
+        // Use package-specific image when provided
+        const safariPoster =
+          safari.image || safariPosters[index] || poster1;
 
         const openDetails = () => {
           setSelectedSafari({
@@ -857,8 +1010,10 @@ useEffect(() => {
             displayActivities: activities,
             displayIncluded: includedItems,
             displayExcluded: excludedItems,
+            displayWhatToCarry: whatToCarry,
             displayPoster: safariPoster,
-            displayDescription: safari.description || safari.overview || "",
+            displayDescription:
+              safari.description || safari.overview || "",
           });
 
           setActiveTab("overview");
@@ -873,15 +1028,15 @@ useEffect(() => {
             key={safari.id || index}
             className="group relative isolate flex min-h-[440px] flex-col justify-end overflow-hidden rounded-[22px] border border-[#d9d3c5] bg-[#082d19] shadow-[0_12px_35px_rgba(8,45,25,0.10)] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_22px_50px_rgba(8,45,25,0.20)] sm:min-h-[470px] sm:rounded-[26px]"
           >
-            {/* CARD IMAGE */}
+            {/* PACKAGE IMAGE */}
             <img
               src={safariPoster}
               alt={safariTitle}
               loading={index === 0 ? "eager" : "lazy"}
-              className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+              className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
             />
 
-            {/* REFINED IMAGE OVERLAY */}
+            {/* IMAGE OVERLAY */}
             <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/45 via-black/5 to-[#03160c]/95" />
             <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#03160c]/75 via-transparent to-transparent" />
 
@@ -920,9 +1075,11 @@ useEffect(() => {
                   <p className="text-[9px] font-semibold uppercase tracking-wider text-white/55">
                     {t("safariPackages.citizens")}
                   </p>
+
                   <p className="mt-1 break-words font-serif text-base font-semibold text-white sm:text-lg">
                     {safari.prices?.citizens || "On request"}
                   </p>
+
                   <p className="mt-1 text-[9px] text-white/50">
                     {t("safariPackages.perPerson")}
                   </p>
@@ -932,9 +1089,11 @@ useEffect(() => {
                   <p className="text-[9px] font-semibold uppercase tracking-wider text-white/55">
                     {t("safariPackages.nonResidents")}
                   </p>
+
                   <p className="mt-1 break-words font-serif text-base font-semibold text-[#f3c45d] sm:text-lg">
                     {safari.prices?.nonResidents || "On request"}
                   </p>
+
                   <p className="mt-1 text-[9px] text-white/50">
                     {t("safariPackages.perPerson")}
                   </p>
@@ -944,10 +1103,12 @@ useEffect(() => {
               {/* ACCOMMODATION */}
               <div className="mt-4 flex items-start gap-3 border-t border-white/15 pt-4">
                 <span className="text-lg text-[#f3c45d]">⌂</span>
+
                 <div className="min-w-0">
                   <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#f3c45d]">
                     {t("safariPackages.accommodation")}
                   </p>
+
                   <p className="mt-1 line-clamp-2 text-xs leading-5 text-white/75">
                     {safariAccommodation || "Accommodation options on request"}
                   </p>
@@ -991,9 +1152,11 @@ useEffect(() => {
       <div className="relative mx-auto max-w-2xl">
         <div className="mb-4 flex items-center justify-center gap-3">
           <span className="h-px w-7 bg-[#dba33a]" />
+
           <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#dba33a]">
             {t("safariPackages.bottomLabel")}
           </p>
+
           <span className="h-px w-7 bg-[#dba33a]" />
         </div>
 
@@ -1038,7 +1201,7 @@ useEffect(() => {
         {/* MODAL HERO */}
         <div className="relative h-[210px] shrink-0 overflow-hidden bg-[#03160c] sm:h-[280px] lg:h-[310px]">
           <img
-            src={selectedSafari.displayPoster || selectedSafari.image}
+            src={selectedSafari.displayPoster || selectedSafari.image || poster1}
             alt={selectedSafari.displayTitle}
             className="absolute inset-0 h-full w-full object-cover object-center"
           />
@@ -1050,6 +1213,7 @@ useEffect(() => {
           <div className="absolute left-4 right-4 top-4 z-10 flex items-center justify-between sm:left-7 sm:right-7 sm:top-6">
             <div className="flex items-center gap-2 rounded-full border border-white/20 bg-black/35 px-3 py-2 backdrop-blur-xl">
               <span className="h-1.5 w-1.5 rounded-full bg-[#e7bb60]" />
+
               <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-white sm:text-[10px]">
                 Curated Safari Experience
               </span>
@@ -1072,6 +1236,7 @@ useEffect(() => {
                 <span className="rounded-full bg-[#dba33a] px-3 py-1.5 text-[9px] font-bold uppercase tracking-wider text-[#082d19]">
                   Featured Journey
                 </span>
+
                 <span className="rounded-full border border-white/30 bg-white/10 px-3 py-1.5 text-[9px] font-semibold text-white backdrop-blur-md">
                   {selectedSafari.displayDuration || "Duration on request"}
                 </span>
@@ -1090,6 +1255,7 @@ useEffect(() => {
 
               <p className="mt-3 flex items-start gap-2 text-xs leading-5 text-white/80 sm:text-sm">
                 <span className="text-[#f3c45d]">✦</span>
+
                 <span>
                   {selectedSafari.displayDeparture ||
                     "Contact us to arrange your departure"}
@@ -1098,14 +1264,16 @@ useEffect(() => {
             </div>
           </div>
 
-          {/* PRICE LABEL */}
+          {/* STARTING PRICE */}
           <div className="absolute bottom-7 right-8 hidden min-w-[175px] rounded-xl border border-white/20 bg-[#082d19]/85 p-4 backdrop-blur-xl lg:block">
             <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-white/55">
               Starting price
             </p>
+
             <p className="mt-1 font-serif text-xl font-bold text-[#f3c45d]">
               {selectedSafari.prices?.citizens || "On request"}
             </p>
+
             <p className="mt-1 text-[9px] text-white/60">
               {t("safariPackages.citizens")} · {t("safariPackages.perPerson")}
             </p>
@@ -1119,6 +1287,7 @@ useEffect(() => {
               <p className="text-[9px] font-bold uppercase tracking-wider text-[#a77b2c]">
                 Destination
               </p>
+
               <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-[#082d19] sm:text-sm">
                 {selectedSafari.displayLocation || "On request"}
               </p>
@@ -1128,6 +1297,7 @@ useEffect(() => {
               <p className="text-[9px] font-bold uppercase tracking-wider text-[#a77b2c]">
                 Duration
               </p>
+
               <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-[#082d19] sm:text-sm">
                 {selectedSafari.displayDuration || "On request"}
               </p>
@@ -1137,6 +1307,7 @@ useEffect(() => {
               <p className="text-[9px] font-bold uppercase tracking-wider text-[#a77b2c]">
                 Experience
               </p>
+
               <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-[#082d19] sm:text-sm">
                 Tailored adventure
               </p>
@@ -1144,13 +1315,14 @@ useEffect(() => {
           </div>
         </div>
 
-        {/* SCROLLABLE DETAILS */}
+        {/* SCROLLABLE MODAL CONTENT */}
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain bg-[#fffdf8] px-4 py-6 sm:px-8 sm:py-8 lg:px-10">
           {/* OVERVIEW AND PRICING */}
           <div className="grid gap-7 lg:grid-cols-[1fr_290px]">
             <section>
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-[#b98b38]" />
+
                 <p className="text-[9px] font-bold uppercase tracking-[0.23em] text-[#a77b2c]">
                   Discover the Experience
                 </p>
@@ -1169,6 +1341,7 @@ useEffect(() => {
                 <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
                   Departure & Logistics
                 </p>
+
                 <p className="mt-2 text-sm leading-6 text-gray-700">
                   {selectedSafari.displayDeparture ||
                     "Contact our team to arrange your departure."}
@@ -1182,9 +1355,11 @@ useEffect(() => {
                 <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/55">
                   Your Safari Investment
                 </p>
+
                 <p className="mt-2 break-words font-serif text-2xl font-bold text-[#f3c45d]">
                   {selectedSafari.prices?.citizens || "On request"}
                 </p>
+
                 <p className="mt-1 text-xs text-white/60">
                   {t("safariPackages.citizens")} · {t("safariPackages.perPerson")}
                 </p>
@@ -1195,9 +1370,11 @@ useEffect(() => {
                   <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
                     Non-resident price
                   </p>
+
                   <p className="mt-1 break-words font-serif text-xl font-semibold text-[#082d19]">
                     {selectedSafari.prices?.nonResidents || "On request"}
                   </p>
+
                   <p className="mt-1 text-xs text-gray-500">
                     {t("safariPackages.nonResidents")}
                   </p>
@@ -1209,6 +1386,7 @@ useEffect(() => {
                   <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
                     Accommodation
                   </p>
+
                   <p className="mt-2 text-sm leading-6 text-gray-600">
                     {selectedSafari.displayAccommodation ||
                       "Accommodation available on request."}
@@ -1223,14 +1401,16 @@ useEffect(() => {
             </aside>
           </div>
 
-          {/* ACTIVITIES */}
+          {/* ACTIVITIES AND ITINERARY */}
           <section className="mt-9 border-t border-[#e9e1d5] pt-7">
             <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
               Make It Memorable
             </p>
+
             <h3 className="mt-2 font-serif text-2xl font-semibold text-[#082d19] sm:text-3xl">
               Activities & Trip Itinerary
             </h3>
+
             <p className="mt-2 text-sm leading-6 text-gray-500">
               Explore the experiences planned for your journey.
             </p>
@@ -1245,6 +1425,7 @@ useEffect(() => {
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#082d19] font-serif text-xs font-bold text-[#f3c45d] transition group-hover:bg-[#dba33a] group-hover:text-[#082d19]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
+
                     <p className="text-sm leading-6 text-gray-600">
                       {activity}
                     </p>
@@ -1264,13 +1445,16 @@ useEffect(() => {
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/10 text-xl text-[#f3c45d]">
                 ⌂
               </span>
+
               <div>
                 <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#f3c45d]">
                   Rest & Recharge
                 </p>
+
                 <h3 className="mt-2 font-serif text-xl font-semibold text-white sm:text-2xl">
                   Accommodation Arrangements
                 </h3>
+
                 <p className="mt-3 whitespace-pre-line text-sm leading-7 text-white/70">
                   {selectedSafari.displayAccommodation ||
                     "Contact us for accommodation options and availability."}
@@ -1284,9 +1468,11 @@ useEffect(() => {
             <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
               Everything You Need to Know
             </p>
+
             <h3 className="mt-2 font-serif text-2xl font-semibold text-[#082d19] sm:text-3xl">
               Package Inclusions & Exclusions
             </h3>
+
             <p className="mt-2 text-sm leading-6 text-gray-500">
               Review what is covered and what you may need to budget for separately.
             </p>
@@ -1298,10 +1484,12 @@ useEffect(() => {
                   <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#dcebd8] text-base font-bold text-[#23633b]">
                     ✓
                   </span>
+
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-[#082d19]">
                       What's Included
                     </h4>
+
                     <p className="mt-1 text-[11px] text-gray-500">
                       Covered in this package
                     </p>
@@ -1315,7 +1503,10 @@ useEffect(() => {
                         <span className="mt-0.5 text-sm font-bold text-green-700">
                           ✓
                         </span>
-                        <p className="text-sm leading-6 text-gray-700">{item}</p>
+
+                        <p className="text-sm leading-6 text-gray-700">
+                          {item}
+                        </p>
                       </div>
                     ))
                   ) : (
@@ -1332,10 +1523,12 @@ useEffect(() => {
                   <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#f8e7d7] text-base font-bold text-[#a75d27]">
                     ×
                   </span>
+
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-[#082d19]">
                       What's Excluded
                     </h4>
+
                     <p className="mt-1 text-[11px] text-gray-500">
                       Additional costs to consider
                     </p>
@@ -1349,7 +1542,10 @@ useEffect(() => {
                         <span className="mt-0.5 text-sm font-bold text-orange-700">
                           ×
                         </span>
-                        <p className="text-sm leading-6 text-gray-700">{item}</p>
+
+                        <p className="text-sm leading-6 text-gray-700">
+                          {item}
+                        </p>
                       </div>
                     ))
                   ) : (
@@ -1362,14 +1558,38 @@ useEffect(() => {
             </div>
           </section>
 
+          {/* WHAT TO CARRY */}
+          {selectedSafari.displayWhatToCarry?.length > 0 && (
+            <section className="mt-9 rounded-2xl border border-[#e7dfd1] bg-white p-5 sm:p-6">
+              <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
+                Prepare for Your Journey
+              </p>
+
+              <h3 className="mt-2 font-serif text-xl font-semibold text-[#082d19] sm:text-2xl">
+                What to Carry
+              </h3>
+
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                {selectedSafari.displayWhatToCarry.map((item, i) => (
+                  <div key={i} className="flex items-start gap-3">
+                    <span className="text-sm font-bold text-[#b98220]">✓</span>
+                    <p className="text-sm leading-6 text-gray-600">{item}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
           {/* PERSONALIZED TRIP */}
           <section className="mt-8 rounded-2xl border border-[#e7dfd1] bg-white p-5 sm:p-6">
             <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
               Your Adventure, Your Way
             </p>
+
             <h3 className="mt-2 font-serif text-xl font-semibold text-[#082d19]">
               Need a personalised safari?
             </h3>
+
             <p className="mt-2 text-sm leading-6 text-gray-600">
               Tell us your preferred travel dates, group size, accommodation
               preferences and activities. Our team can help you plan your trip.
@@ -1384,6 +1604,7 @@ useEffect(() => {
               <p className="truncate font-serif text-base font-semibold text-[#082d19]">
                 {selectedSafari.displayTitle}
               </p>
+
               <p className="mt-1 text-[11px] text-gray-500">
                 From{" "}
                 <span className="font-bold text-[#a77b2c]">
@@ -1430,6 +1651,7 @@ useEffect(() => {
     </div>
   )}
 </section>
+
 
 
 
