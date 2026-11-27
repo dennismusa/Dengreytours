@@ -2633,27 +2633,44 @@ useEffect(() => {
 
 
 
-{/* ===================== ANIMATED GOOGLE REVIEWS ===================== */}
-<section className="relative isolate overflow-hidden bg-[#f7f7f2] py-24 sm:py-28 lg:py-32">
+{/* ===================== DENGRAY GOOGLE REVIEWS ===================== */}
+<section className="relative isolate overflow-hidden bg-[#f7f7f2] py-20 sm:py-24 lg:py-28">
 
   {/* BACKGROUND ATMOSPHERE */}
   <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
     <motion.div
-      animate={{ x: [0, 35, 0], y: [0, -25, 0], scale: [1, 1.12, 1] }}
-      transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
+      animate={{
+        x: [0, 35, 0],
+        y: [0, -25, 0],
+        scale: [1, 1.12, 1],
+      }}
+      transition={{
+        duration: 16,
+        repeat: Infinity,
+        ease: "easeInOut",
+      }}
       className="absolute -left-40 -top-40 h-[450px] w-[450px] rounded-full bg-[#d4af37]/10 blur-[120px]"
     />
 
     <motion.div
-      animate={{ x: [0, -30, 0], y: [0, 30, 0], scale: [1, 1.15, 1] }}
-      transition={{ duration: 19, repeat: Infinity, ease: "easeInOut" }}
+      animate={{
+        x: [0, -30, 0],
+        y: [0, 30, 0],
+        scale: [1, 1.15, 1],
+      }}
+      transition={{
+        duration: 19,
+        repeat: Infinity,
+        ease: "easeInOut",
+      }}
       className="absolute -bottom-40 -right-40 h-[500px] w-[500px] rounded-full bg-[#0d4825]/10 blur-[130px]"
     />
 
     <div
       className="absolute inset-0 opacity-[0.025]"
       style={{
-        backgroundImage: "radial-gradient(#0d4825 0.8px, transparent 0.8px)",
+        backgroundImage:
+          "radial-gradient(#0d4825 0.8px, transparent 0.8px)",
         backgroundSize: "20px 20px",
       }}
     />
@@ -2661,86 +2678,82 @@ useEffect(() => {
 
   <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
-    {/* ===================== INTRODUCTION ===================== */}
+    {/* ===================== SECTION INTRO ===================== */}
     <motion.div
-      initial={{ opacity: 0, y: 45 }}
+      initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
-      transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.8 }}
       className="mx-auto max-w-3xl text-center"
     >
       <div className="mb-7 inline-flex items-center gap-3">
-        <motion.span
-          initial={{ width: 0 }}
-          whileInView={{ width: 38 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="h-px bg-[#c49b42]"
-        />
+        <span className="h-px w-9 bg-[#c49b42]" />
 
         <span className="text-[10px] font-bold uppercase tracking-[0.32em] text-[#0d4825]">
-          {t("testimonialsBadge")}
+          Guest Experiences
         </span>
 
-        <motion.span
-          initial={{ width: 0 }}
-          whileInView={{ width: 38 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="h-px bg-[#c49b42]"
-        />
+        <span className="h-px w-9 bg-[#c49b42]" />
       </div>
 
-      <h2 className="font-serif text-4xl font-medium leading-[1.12] tracking-tight text-[#10251a] sm:text-5xl lg:text-6xl">
-        {t("testimonialsTitle1")}
+      <h2 className="font-serif text-4xl font-medium leading-tight tracking-tight text-[#10251a] sm:text-5xl lg:text-6xl">
+        Real journeys.
+
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.25 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
           className="mt-2 block italic text-[#b38c3e]"
         >
-          {t("testimonialsTitle2")}
+          Real memories.
         </motion.span>
       </h2>
 
-      <motion.p
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8, delay: 0.4 }}
-        className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-[#667168] sm:text-base"
-      >
-        {t("testimonialsDescription")}
-      </motion.p>
+      <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-[#667168] sm:text-base">
+        Every safari tells a story. Discover what our guests have shared
+        about their experiences travelling with DENGRAY ADVENTURES.
+      </p>
+
+      <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#89938a]">
+        Ondiek Hwy · Kisumu, Kenya
+      </p>
     </motion.div>
 
-    {/* ===================== RATING FEATURE ===================== */}
+    {/* ===================== GOOGLE RATING FEATURE ===================== */}
     <motion.div
-      initial={{ opacity: 0, y: 55, scale: 0.97 }}
+      initial={{ opacity: 0, y: 45, scale: 0.97 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.9, delay: 0.15 }}
-      className="mx-auto mt-16 max-w-5xl"
+      transition={{ duration: 0.9, delay: 0.1 }}
+      className="mx-auto mt-14 max-w-5xl"
     >
       <div className="relative overflow-hidden rounded-[2rem] bg-[#092719] shadow-[0_30px_80px_rgba(8,45,25,0.18)]">
 
-        {/* Decorative circles */}
+        {/* DECORATIVE CIRCLES */}
         <motion.div
           animate={{ rotate: 360 }}
-          transition={{ duration: 55, repeat: Infinity, ease: "linear" }}
+          transition={{
+            duration: 55,
+            repeat: Infinity,
+            ease: "linear",
+          }}
           className="pointer-events-none absolute -right-24 -top-48 h-[450px] w-[450px] rounded-full border border-white/10"
         />
 
         <motion.div
           animate={{ rotate: -360 }}
-          transition={{ duration: 65, repeat: Infinity, ease: "linear" }}
+          transition={{
+            duration: 65,
+            repeat: Infinity,
+            ease: "linear",
+          }}
           className="pointer-events-none absolute -right-12 -top-36 h-[350px] w-[350px] rounded-full border border-[#d4af37]/20"
         />
 
         <div className="relative grid gap-9 p-8 sm:grid-cols-[0.8fr_1.5fr] sm:items-center sm:gap-12 sm:p-12 lg:p-14">
 
-          {/* Rating */}
+          {/* GOOGLE RATING */}
           <div className="text-center sm:border-r sm:border-white/15 sm:pr-12">
             <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-white/45">
               Google rating
@@ -2750,21 +2763,33 @@ useEffect(() => {
               initial={{ opacity: 0, scale: 0.6 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ type: "spring", stiffness: 120, damping: 12, delay: 0.3 }}
+              transition={{
+                type: "spring",
+                stiffness: 120,
+                damping: 12,
+              }}
               className="mt-3 font-serif text-7xl font-medium tracking-tight text-white sm:text-8xl"
             >
-              5.0
+              4.9
             </motion.div>
 
             <div className="mt-4 flex justify-center gap-1">
               {[1, 2, 3, 4, 5].map((star, index) => (
                 <motion.span
                   key={star}
-                  initial={{ opacity: 0, scale: 0, rotate: -45 }}
-                  whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
+                  initial={{
+                    opacity: 0,
+                    scale: 0,
+                    rotate: -45,
+                  }}
+                  whileInView={{
+                    opacity: 1,
+                    scale: 1,
+                    rotate: 0,
+                  }}
                   viewport={{ once: true }}
                   transition={{
-                    delay: 0.35 + index * 0.12,
+                    delay: 0.3 + index * 0.12,
                     type: "spring",
                     stiffness: 180,
                   }}
@@ -2776,27 +2801,31 @@ useEffect(() => {
             </div>
 
             <p className="mt-3 text-[10px] uppercase tracking-[0.2em] text-white/45">
-              {t("googleBased")}
+              Based on 12 Google reviews
             </p>
           </div>
 
-          {/* Trust message */}
+          {/* TRUST MESSAGE */}
           <div className="text-center sm:text-left">
             <div className="mb-4 flex items-center justify-center gap-3 sm:justify-start">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-lg font-bold text-[#4285F4]">
                 G
               </span>
+
               <span className="text-[10px] font-bold uppercase tracking-[0.23em] text-white/55">
-                Guest recommendations
+                Recommended by our guests
               </span>
             </div>
 
             <h3 className="font-serif text-2xl leading-tight text-white sm:text-3xl lg:text-4xl">
-              {t("trustedTitle")}
+              Adventures worth talking about.
             </h3>
 
-            <p className="mt-4 max-w-lg text-sm leading-7 text-white/60">
-              {t("trustedDescription")}
+            <p className="mt-4 max-w-lg text-sm leading-7 text-white/65">
+              From unforgettable Maasai Mara safaris to memorable Lake
+              Nakuru experiences, our guests share their stories of
+              knowledgeable guides, thoughtful organisation and incredible
+              wildlife encounters.
             </p>
 
             <div className="mt-7 flex flex-wrap items-center justify-center gap-4 sm:justify-start">
@@ -2806,41 +2835,41 @@ useEffect(() => {
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-3 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:border-[#e5bd64] hover:bg-white/5"
               >
-                {t("viewAllReviews")}
+                View All Google Reviews
+
                 <span className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
                   ↗
                 </span>
               </a>
 
               <span className="text-[10px] uppercase tracking-widest text-white/40">
-                7 guest reviews
+                12 guest reviews
               </span>
             </div>
           </div>
         </div>
 
-        {/* Bottom accent */}
         <motion.div
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 1.3, delay: 0.3 }}
+          transition={{ duration: 1.3 }}
           className="h-1 origin-left bg-gradient-to-r from-[#0d4825] via-[#d4af37] to-transparent"
         />
       </div>
     </motion.div>
 
-    {/* ===================== REVIEWS HEADING ===================== */}
+    {/* ===================== REVIEW HEADING ===================== */}
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.7 }}
-      className="mt-24 flex flex-col justify-between gap-6 border-b border-[#dfe3dc] pb-7 sm:flex-row sm:items-end"
+      className="mt-20 flex flex-col justify-between gap-6 border-b border-[#dfe3dc] pb-7 sm:flex-row sm:items-end"
     >
       <div>
         <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-[#b38c3e]">
-          Genuine guest experiences
+          Genuine Google guest feedback
         </p>
 
         <h3 className="mt-3 font-serif text-3xl text-[#10251a] sm:text-4xl lg:text-5xl">
@@ -2848,10 +2877,11 @@ useEffect(() => {
         </h3>
 
         <p className="mt-3 text-sm text-[#778278]">
-          Moments remembered. Experiences shared.
+          Memorable safaris. Wonderful people. Experiences worth sharing.
         </p>
       </div>
 
+      {/* CAROUSEL CONTROLS */}
       <div className="flex items-center gap-3">
         <span className="mr-2 hidden text-[10px] font-semibold uppercase tracking-widest text-[#89938a] sm:block">
           Explore reviews
@@ -2861,10 +2891,12 @@ useEffect(() => {
           type="button"
           aria-label="Previous reviews"
           onClick={() =>
-            document.getElementById("dengray-reviews-track")?.scrollBy({
-              left: -420,
-              behavior: "smooth",
-            })
+            document
+              .getElementById("dengray-reviews-track")
+              ?.scrollBy({
+                left: -420,
+                behavior: "smooth",
+              })
           }
           className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d5dbd2] text-[#0d4825] transition-all duration-300 hover:border-[#0d4825] hover:bg-[#0d4825] hover:text-white"
         >
@@ -2875,10 +2907,12 @@ useEffect(() => {
           type="button"
           aria-label="Next reviews"
           onClick={() =>
-            document.getElementById("dengray-reviews-track")?.scrollBy({
-              left: 420,
-              behavior: "smooth",
-            })
+            document
+              .getElementById("dengray-reviews-track")
+              ?.scrollBy({
+                left: 420,
+                behavior: "smooth",
+              })
           }
           className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d5dbd2] text-[#0d4825] transition-all duration-300 hover:border-[#0d4825] hover:bg-[#0d4825] hover:text-white"
         >
@@ -2894,84 +2928,141 @@ useEffect(() => {
     >
       {[
         {
+          name: "Bien Odhiambo",
+          initial: "B",
+          details: "New · 8 photos",
+          review:
+            "We paid for a 2 nights 3 days Masai Mara Safari from Kisumu with my fellow friends. Thank you so much Dengray Adventures for organising us this Safari.",
+          tag: "Safari from Kisumu",
+        },
+        {
+          name: "Rhi Jones",
+          initial: "R",
+          details: "New · 1 review · 5 photos",
+          review:
+            "Had an amazing experience at Lake Nakuru National Park today, Patrick our guide was fantastic and full of interesting facts about the animals. Patrick made sure we were able to take plenty of photos and stopped at a few of the viewpoints. Very good value for money, friendly and efficient. Thank you for the perfect day.",
+          tag: "Lake Nakuru Safari",
+        },
+        {
+          name: "Zetu Chicks Farm",
+          initial: "Z",
+          details: "New · Local Guide",
+          review:
+            "Kenya is well blessed with truly gems.",
+          tag: "Kenya Experiences",
+        },
+        {
+          name: "Claudia Dutch",
+          initial: "C",
+          details: "1 review",
+          review:
+            "Top tier indeed no debate.",
+          tag: "Guest Recommendation",
+        },
+        {
           name: "Dancan Omondi",
           initial: "D",
-          details: "1 review · 5 photos",
-          review: "We've just embarked from a 2 nights 3 days Masai Mara Safari. Guess what, I highly recommend and appreciate DENGRAY ADVENTURES for organizing this amazing and unforgettable safari for my family. Denis our Safari guide and still the organizer did an amazing job, from organizing, driving and communicating, he's really professional the way he operates. We were able to spot the Big 5 so close.",
+          details: "Edited · 1 review · 5 photos",
+          review:
+            "We've just embarked from a 2 nights 3 days Masai Mara Safari. I highly recommend and appreciate DENGRAY ADVENTURES for organizing this amazing and unforgettable safari for my family.",
+          tag: "Maasai Mara Safari",
+        },
+        {
+          name: "Beverlyne Adriano",
+          initial: "B",
+          details: "3 reviews",
+          review:
+            "Very jovial tour guide, helped us in explaining everything, helped at taking us good pictures and videos. He was very friendly, I recommend him to anyone who is after quality service.",
+          tag: "Friendly Tour Guide",
+        },
+        {
+          name: "Giacomo Gorghetto",
+          initial: "G",
+          details: "1 review",
+          review:
+            "Very beautiful, I stay very comfortable and I can see more animals.",
+          tag: "Wildlife Experience",
+        },
+        {
+          name: "Harper Schupbach",
+          initial: "H",
+          details: "6 reviews · 3 photos",
+          review:
+            "Denis was a fantastic guide for safari in Masai Mara. He was knowledgeable, kind, and focused. I highly recommend him as a guide! The guide in training, Sylvester, was awesome, too. They are a dynamic duo.",
+          tag: "Knowledgeable Guide",
         },
         {
           name: "Andrea Milán",
           initial: "A",
           details: "3 reviews · 5 photos",
-          review: "We've travelled the world and the Safari with Denis is by far the most marking, beautiful, magical experience that we've ever lived. Not only Denis loves what he does and shares his knowledge with passion and kindness, but he also truly takes care of the details and provides a genuine experience.",
-        },
-        {
-          name: "Harper Schupbach",
-          initial: "H",
-          details: "2 reviews · 3 photos",
-          review: "Denis was a fantastic guide for safari in Masai Mara. He was knowledgeable, kind, and focused. I highly recommend him as a guide! The guide in training, Sylvester, was awesome, too. They are a dynamic duo.",
+          review:
+            "We've travelled the world and the Safari with Denis is by far the most marking, beautiful, magical experience that we've ever lived. Denis shares his knowledge with passion and kindness.",
+          tag: "Unforgettable Experience",
         },
         {
           name: "Antoine Obunde",
           initial: "A",
           details: "1 review",
-          review: "We just embarked from a 2 nights 3 days Masai Mara safari with DENGRAY ADVENTURES. My family had a very amazing and unforgettable experience. I highly recommend Denis who was our Safari guide.",
+          review:
+            "We just embarked from a 2 nights 3 days Masai Mara safari with DENGRAY ADVENTURES. My family had a very amazing and unforgettable experience. I highly recommend Denis who was our Safari guide.",
+          tag: "Family Safari",
         },
         {
           name: "Steinert Liesel",
           initial: "S",
-          details: "3 reviews",
-          review: "The safari was really very interesting and beautifully organised! The guide was friendly and reliable! We are happy to come back.",
-        },
-        {
-          name: "Beverlyne Adriano",
-          initial: "B",
-          details: "2 reviews",
-          review: "Very jovial tour guide, helped us in explaining everything, helped at taking us good pictures and videos. He was very friendly, I recommend him to anyone who is after quality service.",
+          details: "4 reviews · 1 photo",
+          review:
+            "The safari was really very interesting and beautifully organised! The guide was friendly and reliable! We are happy to come back.",
+          tag: "Well Organised Safari",
         },
         {
           name: "hermine_mtnr",
           initial: "H",
           details: "3 reviews · 6 photos",
-          review: "Amazing experience! The ranger was very friendly and went out of his way to accommodate our special requests. We had fantastic accommodation in Nakuru and a 7-hour stay in the national park – highly recommended! An unforgettable experience.",
+          review:
+            "Amazing experience! The ranger was very friendly and went out of his way to accommodate our special requests. We had fantastic accommodation in Nakuru and a 7-hour stay in the national park – highly recommended! An unforgettable experience.",
+          tag: "Lake Nakuru Experience",
         },
       ].map((review, index) => (
         <motion.article
           key={review.name}
-          initial={{ opacity: 0, y: 45 }}
+          initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{
             duration: 0.65,
-            delay: Math.min(index * 0.09, 0.45),
+            delay: Math.min(index * 0.05, 0.35),
             ease: [0.22, 1, 0.36, 1],
           }}
-          whileHover={{ y: -9, scale: 1.015 }}
-          className="group flex w-[88vw] max-w-[390px] shrink-0 snap-start flex-col overflow-hidden rounded-[1.6rem] border border-[#e5e7df] bg-white p-6 shadow-[0_8px_30px_rgba(16,37,26,0.035)] transition-shadow duration-500 hover:border-[#c9b16f]/60 hover:shadow-[0_25px_55px_rgba(16,37,26,0.11)] sm:w-[390px] sm:p-7"
+          whileHover={{ y: -7 }}
+          className="group relative flex w-[88vw] max-w-[390px] shrink-0 snap-start flex-col overflow-hidden rounded-[1.6rem] border border-[#e5e7df] bg-white p-6 shadow-[0_8px_30px_rgba(16,37,26,0.035)] transition-shadow duration-500 hover:border-[#c9b16f]/60 hover:shadow-[0_25px_55px_rgba(16,37,26,0.11)] sm:w-[390px] sm:p-7"
         >
-          {/* Card top */}
-          <div className="flex items-center justify-between">
-            <div className="flex gap-1 text-lg tracking-wider text-[#c49b42]">
-              {[1, 2, 3, 4, 5].map((star, i) => (
-                <motion.span
-                  key={star}
-                  initial={{ opacity: 0, scale: 0.5 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: 0.2 + i * 0.08 }}
-                >
-                  ★
-                </motion.span>
-              ))}
+          {/* CARD HEADER */}
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#f1f4f0] text-sm font-bold text-[#4285F4]">
+                G
+              </span>
+
+              <span className="text-[9px] font-bold uppercase tracking-wider text-[#68756a]">
+                Google review
+              </span>
             </div>
 
             <span className="rounded-full bg-[#edf5ed] px-3 py-1.5 text-[9px] font-bold uppercase tracking-wider text-[#23613a]">
-              {t("verifiedReview")}
+              Guest feedback
             </span>
           </div>
 
-          {/* Quote */}
-          <div className="relative mt-7 flex-1">
+          {/* REVIEW TAG */}
+          <div className="mt-6">
+            <span className="rounded-full border border-[#e5d8b9] bg-[#fbf8f0] px-3 py-1.5 text-[9px] font-semibold uppercase tracking-wider text-[#96732e]">
+              {review.tag}
+            </span>
+          </div>
+
+          {/* REVIEW TEXT */}
+          <div className="relative mt-5 flex-1">
             <span className="absolute -top-5 left-0 font-serif text-6xl leading-none text-[#d9c99e]/70">
               “
             </span>
@@ -2981,7 +3072,7 @@ useEffect(() => {
             </p>
           </div>
 
-          {/* Reviewer */}
+          {/* REVIEWER */}
           <div className="mt-7 flex items-center gap-3 border-t border-[#edf0e9] pt-5">
             <motion.div
               whileHover={{ rotate: 8, scale: 1.08 }}
@@ -2994,22 +3085,23 @@ useEffect(() => {
               <h4 className="truncate text-sm font-bold text-[#183321]">
                 {review.name}
               </h4>
+
               <p className="mt-1 text-[10px] text-[#89938a]">
                 {review.details}
               </p>
             </div>
 
-            <div className="ml-auto flex h-8 w-8 items-center justify-center rounded-full bg-[#f4f6fa] text-lg font-bold text-[#4285F4]">
+            <div className="ml-auto flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#f4f6fa] text-lg font-bold text-[#4285F4]">
               G
             </div>
           </div>
 
-          {/* Animated bottom accent */}
+          {/* CARD ACCENT */}
           <motion.div
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.3 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
             className="absolute bottom-0 left-0 h-[3px] w-full origin-left bg-gradient-to-r from-[#0d4825] via-[#d4af37] to-transparent"
           />
         </motion.article>
@@ -3027,25 +3119,47 @@ useEffect(() => {
           transition: { staggerChildren: 0.13 },
         },
       }}
-      className="mt-12 grid grid-cols-2 gap-3 md:grid-cols-4"
+      className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4"
     >
       {[
-        { value: "5.0", label: t("googleRating"), stars: true },
-        { value: "7", label: t("verifiedReviews") },
-        { value: "100%", label: t("satisfiedGuests") },
-        { value: "24/7", label: t("travelSupport") },
+        {
+          value: "4.9/5",
+          label: "Google Rating",
+          stars: true,
+        },
+        {
+          value: "12",
+          label: "Google Reviews",
+        },
+        {
+          value: "Kisumu",
+          label: "Based in Kenya",
+        },
+        {
+          value: "Kenya",
+          label: "Safari Experiences",
+        },
       ].map((item) => (
         <motion.div
           key={item.label}
           variants={{
-            hidden: { opacity: 0, y: 35 },
-            visible: { opacity: 1, y: 0 },
+            hidden: {
+              opacity: 0,
+              y: 30,
+            },
+            visible: {
+              opacity: 1,
+              y: 0,
+            },
           }}
-          transition={{ duration: 0.65, ease: "easeOut" }}
+          transition={{
+            duration: 0.65,
+            ease: "easeOut",
+          }}
           whileHover={{ y: -5 }}
           className="rounded-[1.4rem] border border-[#e3e5dd] bg-white px-4 py-7 text-center shadow-sm transition-shadow duration-300 hover:shadow-lg sm:py-9"
         >
-          <div className="font-serif text-3xl text-[#0d4825] sm:text-4xl">
+          <div className="font-serif text-2xl text-[#0d4825] sm:text-4xl">
             {item.value}
           </div>
 
@@ -3072,7 +3186,11 @@ useEffect(() => {
     >
       <motion.div
         animate={{ rotate: 360 }}
-        transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
+        transition={{
+          duration: 40,
+          repeat: Infinity,
+          ease: "linear",
+        }}
         className="pointer-events-none absolute -right-16 -top-28 h-64 w-64 rounded-full border border-[#0d4825]/10"
       />
 
@@ -3086,7 +3204,8 @@ useEffect(() => {
         </h3>
 
         <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#69756b]">
-          Travel with people who care about the details, the destination and the memories you take home.
+          Join our guests and discover Kenya through memorable safaris,
+          knowledgeable guides and experiences worth sharing.
         </p>
 
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -3098,8 +3217,11 @@ useEffect(() => {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 rounded-full bg-[#0d4825] px-8 py-4 text-[10px] font-bold uppercase tracking-[0.16em] text-white shadow-lg shadow-[#0d4825]/15 transition-colors hover:bg-[#082d19]"
           >
-            {t("writeReview")}
-            <span className="text-[#e5bd64]">↗</span>
+            Share Your Experience
+
+            <span className="text-[#e5bd64]">
+              ↗
+            </span>
           </motion.a>
 
           <motion.a
@@ -3110,7 +3232,7 @@ useEffect(() => {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-full border border-[#b8c1b6] px-8 py-4 text-[10px] font-bold uppercase tracking-[0.16em] text-[#173b25] transition-colors hover:border-[#0d4825] hover:bg-white"
           >
-            {t("viewAllReviews")}
+            Read Google Reviews
           </motion.a>
         </div>
       </div>
@@ -3118,6 +3240,17 @@ useEffect(() => {
 
   </div>
 </section>
+
+
+
+
+
+
+
+
+
+
+
 
 
 
