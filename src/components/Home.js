@@ -39,6 +39,12 @@ import poster5 from "../assets/poster5.jpg";
 import poster6 from "../assets/poster6.jpg";
 import poster7 from "../assets/poster7.jpg";
 import poster8 from "../assets/poster8.jpg";
+import poster9 from "../assets/poster9.jpg";
+import poster10 from "../assets/poster10.jpg";
+
+
+
+import { X } from "lucide-react";
 
 function Home() {
   useLanguageSync();
@@ -446,6 +452,102 @@ const safariPackages = [
     ],
     image: poster8,
     bookingPhone: "254112277671",
+  },
+
+  //9.Kanyimon Adventures Park
+ 
+  // 9. KANYIMON ADVENTURE PARK
+  {
+    id: "kanyimon-adventure-park",
+    title: "Kanyimon Adventure Park",
+    location: "Kajulu, Kisumu",
+    duration: "1 Day Adventure",
+    departure: "United Mall, Kisumu · 30-minute drive",
+    prices: {
+      citizens: "KSh. 3,700",
+      nonResidents: "KSh. 3,700",
+    },
+    accommodation: "Day adventure experience. No overnight accommodation.",
+    description:
+      "Tell a friend to tell a friend! Get ready for an exciting group adventure at Kanyimon Adventure Park in Kajulu. Bring your friends and enjoy a full day of outdoor activities, thrilling challenges and unforgettable memories. Special group rate: KSh. 3,700 per person for a group of 15 people.",
+    activities: [
+      "HIGH ROPES — Level 1 and Level 2",
+      "Sky Cycling",
+      "Giant Swing",
+      "Side Swings",
+      "Archery",
+      "Bouncing Castle",
+      "Trampoline",
+      "Ziplining",
+      "Paintball Shooting",
+      "Hiking",
+      "Soft drinks (soda)",
+    ],
+    included: [
+      "Adventure activities listed in the package.",
+      "Soft drinks (soda).",
+    ],
+    excluded: [
+      "Personal expenses.",
+      "Additional food and drinks.",
+      "Services not listed in the package.",
+    ],
+    whatToCarry: [
+      "Comfortable sportswear.",
+      "Comfortable closed shoes.",
+      "A camera or phone.",
+      "Personal essentials.",
+    ],
+    dates: [
+      "6th December 2026",
+      "13th December 2026",
+      "20th December 2026",
+      "27th December 2026",
+    ],
+    bookingDeposit: "KSh. 1,000",
+    paymentDetails: {
+      method: "Pochi la Biashara",
+      number: "0703944854",
+      name: "Denning Ochieng",
+    },
+    bookingPhone: "254112277671",
+    image: poster9,
+  },
+
+  // 10. NEW MONTH MERRY CHRISTMAS OFFER
+  {
+    id: "merry-christmas-offer",
+    title: "New Month Merry Christmas Offer",
+    location: "Kenya",
+    duration: "December Holiday Special",
+    departure: "Contact us for departure arrangements",
+    prices: {
+      citizens: "Contact Us",
+      nonResidents: "Contact Us",
+    },
+    accommodation: "Available depending on your selected holiday package.",
+    description:
+      "Celebrate the new month and Merry Christmas season with DENGRAY ADVENTURES! Make this festive season unforgettable with exciting holiday getaways, memorable safari experiences and special travel offers. Contact our team for available destinations, package prices and booking arrangements.",
+    activities: [
+      "Festive season safari experiences.",
+      "Family and group holiday adventures.",
+      "Wildlife and nature experiences.",
+      "Customised holiday travel packages.",
+    ],
+    included: [
+      "Package inclusions depend on the selected holiday experience.",
+      "Contact us for the full package details.",
+    ],
+    excluded: [
+      "Items not specified in the selected package.",
+    ],
+    whatToCarry: [
+      "Personal travel essentials.",
+      "Comfortable clothing.",
+      "Camera or phone.",
+    ],
+    bookingPhone: "254112277671",
+    image: poster10,
   },
 ];
 
@@ -983,7 +1085,7 @@ useEffect(() => {
 
         const whatToCarry = safari.whatToCarry || [];
 
-        // All eight package posters
+        // ALL TEN PACKAGE POSTERS
         const safariPosters = [
           poster1,
           poster2,
@@ -993,9 +1095,11 @@ useEffect(() => {
           poster6,
           poster7,
           poster8,
+          poster9,
+          poster10,
         ];
 
-        // Use package-specific image when provided
+        // Prefer package-specific image, otherwise use poster by index
         const safariPoster =
           safari.image || safariPosters[index] || poster1;
 
@@ -1048,7 +1152,11 @@ useEffect(() => {
 
               <span className="flex items-center gap-1.5 rounded-full border border-[#e8bd68]/40 bg-[#082d19]/75 px-3 py-2 text-[9px] font-semibold uppercase tracking-wider text-[#f3c45d] backdrop-blur-lg sm:text-[10px]">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#f3c45d]" />
-                Signature Journey
+                {safari.id === "kanyimon-adventure-park"
+                  ? "Adventure Special"
+                  : safari.id === "merry-christmas-offer"
+                    ? "Festive Special"
+                    : "Signature Journey"}
               </span>
             </div>
 
@@ -1064,7 +1172,7 @@ useEffect(() => {
 
               <div className="mt-3 flex items-center gap-2 text-xs text-white/75">
                 <span className="text-[#f3c45d]">⌖</span>
-                <span className="line-clamp-1">
+                <span className="line-clamp-2">
                   {safariDeparture || "Departure arrangements on request"}
                 </span>
               </div>
@@ -1081,7 +1189,9 @@ useEffect(() => {
                   </p>
 
                   <p className="mt-1 text-[9px] text-white/50">
-                    {t("safariPackages.perPerson")}
+                    {safari.id === "kanyimon-adventure-park"
+                      ? "Per person · Group of 15"
+                      : t("safariPackages.perPerson")}
                   </p>
                 </div>
 
@@ -1100,17 +1210,25 @@ useEffect(() => {
                 </div>
               </div>
 
-              {/* ACCOMMODATION */}
+              {/* ACCOMMODATION / BOOKING INFO */}
               <div className="mt-4 flex items-start gap-3 border-t border-white/15 pt-4">
                 <span className="text-lg text-[#f3c45d]">⌂</span>
 
                 <div className="min-w-0">
                   <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#f3c45d]">
-                    {t("safariPackages.accommodation")}
+                    {safari.id === "kanyimon-adventure-park"
+                      ? "Booking Deposit"
+                      : safari.id === "merry-christmas-offer"
+                        ? "Festive Booking"
+                        : t("safariPackages.accommodation")}
                   </p>
 
                   <p className="mt-1 line-clamp-2 text-xs leading-5 text-white/75">
-                    {safariAccommodation || "Accommodation options on request"}
+                    {safari.id === "kanyimon-adventure-park"
+                      ? "Reserve your slot with KSh. 1,000"
+                      : safari.id === "merry-christmas-offer"
+                        ? "Contact us for Christmas offers"
+                        : safariAccommodation || "Accommodation options on request"}
                   </p>
                 </div>
               </div>
@@ -1215,7 +1333,11 @@ useEffect(() => {
               <span className="h-1.5 w-1.5 rounded-full bg-[#e7bb60]" />
 
               <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-white sm:text-[10px]">
-                Curated Safari Experience
+                {selectedSafari.id === "kanyimon-adventure-park"
+                  ? "Adventure Park Experience"
+                  : selectedSafari.id === "merry-christmas-offer"
+                    ? "Festive Season Special"
+                    : "Curated Safari Experience"}
               </span>
             </div>
 
@@ -1234,7 +1356,11 @@ useEffect(() => {
             <div className="max-w-3xl">
               <div className="mb-3 flex flex-wrap gap-2">
                 <span className="rounded-full bg-[#dba33a] px-3 py-1.5 text-[9px] font-bold uppercase tracking-wider text-[#082d19]">
-                  Featured Journey
+                  {selectedSafari.id === "kanyimon-adventure-park"
+                    ? "Group Adventure"
+                    : selectedSafari.id === "merry-christmas-offer"
+                      ? "Christmas Offer"
+                      : "Featured Journey"}
                 </span>
 
                 <span className="rounded-full border border-white/30 bg-white/10 px-3 py-1.5 text-[9px] font-semibold text-white backdrop-blur-md">
@@ -1255,7 +1381,6 @@ useEffect(() => {
 
               <p className="mt-3 flex items-start gap-2 text-xs leading-5 text-white/80 sm:text-sm">
                 <span className="text-[#f3c45d]">✦</span>
-
                 <span>
                   {selectedSafari.displayDeparture ||
                     "Contact us to arrange your departure"}
@@ -1267,7 +1392,9 @@ useEffect(() => {
           {/* STARTING PRICE */}
           <div className="absolute bottom-7 right-8 hidden min-w-[175px] rounded-xl border border-white/20 bg-[#082d19]/85 p-4 backdrop-blur-xl lg:block">
             <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-white/55">
-              Starting price
+              {selectedSafari.id === "kanyimon-adventure-park"
+                ? "Price per person"
+                : "Starting price"}
             </p>
 
             <p className="mt-1 font-serif text-xl font-bold text-[#f3c45d]">
@@ -1275,7 +1402,9 @@ useEffect(() => {
             </p>
 
             <p className="mt-1 text-[9px] text-white/60">
-              {t("safariPackages.citizens")} · {t("safariPackages.perPerson")}
+              {selectedSafari.id === "kanyimon-adventure-park"
+                ? "Group of 15 people"
+                : t("safariPackages.citizens")}
             </p>
           </div>
         </div>
@@ -1287,7 +1416,6 @@ useEffect(() => {
               <p className="text-[9px] font-bold uppercase tracking-wider text-[#a77b2c]">
                 Destination
               </p>
-
               <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-[#082d19] sm:text-sm">
                 {selectedSafari.displayLocation || "On request"}
               </p>
@@ -1297,7 +1425,6 @@ useEffect(() => {
               <p className="text-[9px] font-bold uppercase tracking-wider text-[#a77b2c]">
                 Duration
               </p>
-
               <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-[#082d19] sm:text-sm">
                 {selectedSafari.displayDuration || "On request"}
               </p>
@@ -1307,9 +1434,12 @@ useEffect(() => {
               <p className="text-[9px] font-bold uppercase tracking-wider text-[#a77b2c]">
                 Experience
               </p>
-
               <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-[#082d19] sm:text-sm">
-                Tailored adventure
+                {selectedSafari.id === "kanyimon-adventure-park"
+                  ? "Adventure activities"
+                  : selectedSafari.id === "merry-christmas-offer"
+                    ? "Festive holiday"
+                    : "Tailored adventure"}
               </p>
             </div>
           </div>
@@ -1322,38 +1452,63 @@ useEffect(() => {
             <section>
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-[#b98b38]" />
-
                 <p className="text-[9px] font-bold uppercase tracking-[0.23em] text-[#a77b2c]">
                   Discover the Experience
                 </p>
               </div>
 
               <h3 className="mt-3 font-serif text-2xl font-semibold text-[#082d19] sm:text-3xl">
-                Discover something extraordinary.
+                {selectedSafari.id === "kanyimon-adventure-park"
+                  ? "A day filled with adventure."
+                  : selectedSafari.id === "merry-christmas-offer"
+                    ? "Make this Christmas memorable."
+                    : "Discover something extraordinary."}
               </h3>
 
               <p className="mt-4 whitespace-pre-line text-sm leading-7 text-gray-600">
                 {selectedSafari.displayDescription ||
-                  `Experience ${selectedSafari.displayTitle} with a journey filled with memorable moments, remarkable scenery and authentic travel experiences. Contact our team for a personalised itinerary.`}
+                  selectedSafari.description ||
+                  "Contact our team for more information about this experience."}
               </p>
 
               <div className="mt-5 rounded-xl border border-[#e9e1d5] bg-white p-4 sm:p-5">
                 <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
                   Departure & Logistics
                 </p>
-
                 <p className="mt-2 text-sm leading-6 text-gray-700">
                   {selectedSafari.displayDeparture ||
                     "Contact our team to arrange your departure."}
                 </p>
               </div>
+
+              {/* SPECIAL DATES */}
+              {selectedSafari.dates?.length > 0 && (
+                <div className="mt-5 rounded-xl border border-[#e9e1d5] bg-white p-4 sm:p-5">
+                  <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#a77b2c]">
+                    Available Dates
+                  </p>
+
+                  <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                    {selectedSafari.dates.map((date, index) => (
+                      <div
+                        key={index}
+                        className="rounded-lg bg-[#f7f3e9] px-3 py-3 text-sm font-medium text-[#082d19]"
+                      >
+                        {date}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </section>
 
             {/* PRICE BREAKDOWN */}
             <aside className="overflow-hidden rounded-2xl border border-[#e7dfd1] bg-white shadow-sm">
               <div className="bg-[#082d19] p-5 sm:p-6">
                 <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/55">
-                  Your Safari Investment
+                  {selectedSafari.id === "kanyimon-adventure-park"
+                    ? "Group Adventure Price"
+                    : "Your Travel Investment"}
                 </p>
 
                 <p className="mt-2 break-words font-serif text-2xl font-bold text-[#f3c45d]">
@@ -1361,41 +1516,71 @@ useEffect(() => {
                 </p>
 
                 <p className="mt-1 text-xs text-white/60">
-                  {t("safariPackages.citizens")} · {t("safariPackages.perPerson")}
+                  {selectedSafari.id === "kanyimon-adventure-park"
+                    ? "Per person · Group of 15"
+                    : t("safariPackages.citizens")}
                 </p>
               </div>
 
               <div className="space-y-4 p-5">
-                <div>
-                  <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
-                    Non-resident price
-                  </p>
+                {selectedSafari.id === "kanyimon-adventure-park" ? (
+                  <>
+                    <div>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
+                        Booking Deposit
+                      </p>
+                      <p className="mt-1 font-serif text-xl font-semibold text-[#082d19]">
+                        KSh. 1,000
+                      </p>
+                      <p className="mt-1 text-xs text-gray-500">
+                        Reserve your adventure slot
+                      </p>
+                    </div>
 
-                  <p className="mt-1 break-words font-serif text-xl font-semibold text-[#082d19]">
-                    {selectedSafari.prices?.nonResidents || "On request"}
-                  </p>
+                    <div className="h-px bg-[#eee7dc]" />
 
-                  <p className="mt-1 text-xs text-gray-500">
-                    {t("safariPackages.nonResidents")}
-                  </p>
-                </div>
+                    <div>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
+                        Payment Details
+                      </p>
+                      <p className="mt-2 text-sm font-semibold text-[#082d19]">
+                        Pochi la Biashara
+                      </p>
+                      <p className="mt-1 text-sm text-gray-600">
+                        0703944854
+                      </p>
+                      <p className="mt-1 text-sm text-gray-600">
+                        Denning Ochieng
+                      </p>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
+                        Non-resident price
+                      </p>
+                      <p className="mt-1 break-words font-serif text-xl font-semibold text-[#082d19]">
+                        {selectedSafari.prices?.nonResidents || "On request"}
+                      </p>
+                    </div>
 
-                <div className="h-px bg-[#eee7dc]" />
+                    <div className="h-px bg-[#eee7dc]" />
 
-                <div>
-                  <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
-                    Accommodation
-                  </p>
-
-                  <p className="mt-2 text-sm leading-6 text-gray-600">
-                    {selectedSafari.displayAccommodation ||
-                      "Accommodation available on request."}
-                  </p>
-                </div>
+                    <div>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-gray-400">
+                        Accommodation
+                      </p>
+                      <p className="mt-2 text-sm leading-6 text-gray-600">
+                        {selectedSafari.displayAccommodation ||
+                          "Contact us for accommodation options and availability."}
+                      </p>
+                    </div>
+                  </>
+                )}
 
                 <p className="rounded-lg bg-[#f7f3e9] p-3 text-[10px] leading-5 text-gray-600">
-                  Confirm availability, final arrangements and applicable
-                  charges with our team before booking.
+                  Confirm availability and booking arrangements with our team.
                 </p>
               </div>
             </aside>
@@ -1408,7 +1593,9 @@ useEffect(() => {
             </p>
 
             <h3 className="mt-2 font-serif text-2xl font-semibold text-[#082d19] sm:text-3xl">
-              Activities & Trip Itinerary
+              {selectedSafari.id === "kanyimon-adventure-park"
+                ? "Adventure Activities"
+                : "Activities & Trip Itinerary"}
             </h3>
 
             <p className="mt-2 text-sm leading-6 text-gray-500">
@@ -1448,16 +1635,22 @@ useEffect(() => {
 
               <div>
                 <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#f3c45d]">
-                  Rest & Recharge
+                  {selectedSafari.id === "kanyimon-adventure-park"
+                    ? "Refreshments"
+                    : "Rest & Recharge"}
                 </p>
 
                 <h3 className="mt-2 font-serif text-xl font-semibold text-white sm:text-2xl">
-                  Accommodation Arrangements
+                  {selectedSafari.id === "kanyimon-adventure-park"
+                    ? "What's Provided"
+                    : "Accommodation Arrangements"}
                 </h3>
 
                 <p className="mt-3 whitespace-pre-line text-sm leading-7 text-white/70">
-                  {selectedSafari.displayAccommodation ||
-                    "Contact us for accommodation options and availability."}
+                  {selectedSafari.id === "kanyimon-adventure-park"
+                    ? "Soft drinks (soda) are included in the adventure experience."
+                    : selectedSafari.displayAccommodation ||
+                      "Contact us for accommodation options and availability."}
                 </p>
               </div>
             </div>
@@ -1489,7 +1682,6 @@ useEffect(() => {
                     <h4 className="font-serif text-xl font-semibold text-[#082d19]">
                       What's Included
                     </h4>
-
                     <p className="mt-1 text-[11px] text-gray-500">
                       Covered in this package
                     </p>
@@ -1503,7 +1695,6 @@ useEffect(() => {
                         <span className="mt-0.5 text-sm font-bold text-green-700">
                           ✓
                         </span>
-
                         <p className="text-sm leading-6 text-gray-700">
                           {item}
                         </p>
@@ -1528,7 +1719,6 @@ useEffect(() => {
                     <h4 className="font-serif text-xl font-semibold text-[#082d19]">
                       What's Excluded
                     </h4>
-
                     <p className="mt-1 text-[11px] text-gray-500">
                       Additional costs to consider
                     </p>
@@ -1542,7 +1732,6 @@ useEffect(() => {
                         <span className="mt-0.5 text-sm font-bold text-orange-700">
                           ×
                         </span>
-
                         <p className="text-sm leading-6 text-gray-700">
                           {item}
                         </p>
@@ -1587,12 +1776,12 @@ useEffect(() => {
             </p>
 
             <h3 className="mt-2 font-serif text-xl font-semibold text-[#082d19]">
-              Need a personalised safari?
+              Need more information?
             </h3>
 
             <p className="mt-2 text-sm leading-6 text-gray-600">
-              Tell us your preferred travel dates, group size, accommodation
-              preferences and activities. Our team can help you plan your trip.
+              Contact DENGRAY ADVENTURES for booking assistance, availability,
+              payment arrangements and any additional information about this experience.
             </p>
           </section>
         </div>
@@ -1606,35 +1795,35 @@ useEffect(() => {
               </p>
 
               <p className="mt-1 text-[11px] text-gray-500">
-                From{" "}
-                <span className="font-bold text-[#a77b2c]">
-                  {selectedSafari.prices?.citizens || "Price on request"}
-                </span>
-                {" "}· Contact us to confirm availability
+                {selectedSafari.id === "kanyimon-adventure-park"
+                  ? "KSh. 1,000 deposit · KSh. 3,700 per person"
+                  : `From ${selectedSafari.prices?.citizens || "Price on request"} · Contact us to confirm availability`}
               </p>
             </div>
 
             <div className="grid grid-cols-2 gap-2 sm:flex sm:shrink-0 sm:gap-3">
               <a
                 href={`https://wa.me/254112277671?text=${encodeURIComponent(
-                  `Hello! I am interested in booking ${selectedSafari.displayTitle}. Please share availability, payment details and the booking process.`
+                  selectedSafari.id === "kanyimon-adventure-park"
+                    ? "Hello DENGRAY ADVENTURES, I would like to book Kanyimon Adventure Park. Please confirm available dates and how to pay the KSh. 1,000 deposit."
+                    : `Hello! I am interested in booking ${selectedSafari.displayTitle}. Please share availability, payment details and the booking process.`
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 rounded-full bg-[#082d19] px-4 py-3 text-[10px] font-bold text-white transition hover:bg-[#124b2d] sm:px-6 sm:text-xs"
               >
-                Book This Safari <span>↗</span>
+                Book This Experience <span>↗</span>
               </a>
 
               <a
                 href={`https://wa.me/254112277671?text=${encodeURIComponent(
-                  `Hello! Please send me a detailed quotation for ${selectedSafari.displayTitle}, including pricing, availability, accommodation, itinerary, inclusions and exclusions.`
+                  `Hello DENGRAY ADVENTURES, please send me more information about ${selectedSafari.displayTitle}, including availability and payment details.`
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 rounded-full bg-[#dba33a] px-4 py-3 text-[10px] font-bold text-[#082d19] transition hover:bg-[#efc15b] sm:px-6 sm:text-xs"
               >
-                Request a Quote <span>→</span>
+                Request Details <span>→</span>
               </a>
             </div>
           </div>
@@ -2639,38 +2828,21 @@ useEffect(() => {
   {/* BACKGROUND ATMOSPHERE */}
   <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
     <motion.div
-      animate={{
-        x: [0, 35, 0],
-        y: [0, -25, 0],
-        scale: [1, 1.12, 1],
-      }}
-      transition={{
-        duration: 16,
-        repeat: Infinity,
-        ease: "easeInOut",
-      }}
+      animate={{ x: [0, 35, 0], y: [0, -25, 0], scale: [1, 1.12, 1] }}
+      transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
       className="absolute -left-40 -top-40 h-[450px] w-[450px] rounded-full bg-[#d4af37]/10 blur-[120px]"
     />
 
     <motion.div
-      animate={{
-        x: [0, -30, 0],
-        y: [0, 30, 0],
-        scale: [1, 1.15, 1],
-      }}
-      transition={{
-        duration: 19,
-        repeat: Infinity,
-        ease: "easeInOut",
-      }}
+      animate={{ x: [0, -30, 0], y: [0, 30, 0], scale: [1, 1.15, 1] }}
+      transition={{ duration: 19, repeat: Infinity, ease: "easeInOut" }}
       className="absolute -bottom-40 -right-40 h-[500px] w-[500px] rounded-full bg-[#0d4825]/10 blur-[130px]"
     />
 
     <div
       className="absolute inset-0 opacity-[0.025]"
       style={{
-        backgroundImage:
-          "radial-gradient(#0d4825 0.8px, transparent 0.8px)",
+        backgroundImage: "radial-gradient(#0d4825 0.8px, transparent 0.8px)",
         backgroundSize: "20px 20px",
       }}
     />
@@ -2678,7 +2850,7 @@ useEffect(() => {
 
   <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
-    {/* ===================== SECTION INTRO ===================== */}
+    {/* SECTION INTRO */}
     <motion.div
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -2688,17 +2860,14 @@ useEffect(() => {
     >
       <div className="mb-7 inline-flex items-center gap-3">
         <span className="h-px w-9 bg-[#c49b42]" />
-
         <span className="text-[10px] font-bold uppercase tracking-[0.32em] text-[#0d4825]">
           Guest Experiences
         </span>
-
         <span className="h-px w-9 bg-[#c49b42]" />
       </div>
 
       <h2 className="font-serif text-4xl font-medium leading-tight tracking-tight text-[#10251a] sm:text-5xl lg:text-6xl">
         Real journeys.
-
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -2720,7 +2889,7 @@ useEffect(() => {
       </p>
     </motion.div>
 
-    {/* ===================== GOOGLE RATING FEATURE ===================== */}
+    {/* GOOGLE RATING FEATURE */}
     <motion.div
       initial={{ opacity: 0, y: 45, scale: 0.97 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
@@ -2730,30 +2899,20 @@ useEffect(() => {
     >
       <div className="relative overflow-hidden rounded-[2rem] bg-[#092719] shadow-[0_30px_80px_rgba(8,45,25,0.18)]">
 
-        {/* DECORATIVE CIRCLES */}
         <motion.div
           animate={{ rotate: 360 }}
-          transition={{
-            duration: 55,
-            repeat: Infinity,
-            ease: "linear",
-          }}
+          transition={{ duration: 55, repeat: Infinity, ease: "linear" }}
           className="pointer-events-none absolute -right-24 -top-48 h-[450px] w-[450px] rounded-full border border-white/10"
         />
 
         <motion.div
           animate={{ rotate: -360 }}
-          transition={{
-            duration: 65,
-            repeat: Infinity,
-            ease: "linear",
-          }}
+          transition={{ duration: 65, repeat: Infinity, ease: "linear" }}
           className="pointer-events-none absolute -right-12 -top-36 h-[350px] w-[350px] rounded-full border border-[#d4af37]/20"
         />
 
         <div className="relative grid gap-9 p-8 sm:grid-cols-[0.8fr_1.5fr] sm:items-center sm:gap-12 sm:p-12 lg:p-14">
 
-          {/* GOOGLE RATING */}
           <div className="text-center sm:border-r sm:border-white/15 sm:pr-12">
             <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-white/45">
               Google rating
@@ -2763,36 +2922,20 @@ useEffect(() => {
               initial={{ opacity: 0, scale: 0.6 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              transition={{
-                type: "spring",
-                stiffness: 120,
-                damping: 12,
-              }}
+              transition={{ type: "spring", stiffness: 120, damping: 12 }}
               className="mt-3 font-serif text-7xl font-medium tracking-tight text-white sm:text-8xl"
             >
-              4.9
+              5.0
             </motion.div>
 
             <div className="mt-4 flex justify-center gap-1">
               {[1, 2, 3, 4, 5].map((star, index) => (
                 <motion.span
                   key={star}
-                  initial={{
-                    opacity: 0,
-                    scale: 0,
-                    rotate: -45,
-                  }}
-                  whileInView={{
-                    opacity: 1,
-                    scale: 1,
-                    rotate: 0,
-                  }}
+                  initial={{ opacity: 0, scale: 0, rotate: -45 }}
+                  whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
                   viewport={{ once: true }}
-                  transition={{
-                    delay: 0.3 + index * 0.12,
-                    type: "spring",
-                    stiffness: 180,
-                  }}
+                  transition={{ delay: 0.3 + index * 0.12, type: "spring", stiffness: 180 }}
                   className="text-xl text-[#e5bd64]"
                 >
                   ★
@@ -2801,17 +2944,15 @@ useEffect(() => {
             </div>
 
             <p className="mt-3 text-[10px] uppercase tracking-[0.2em] text-white/45">
-              Based on 12 Google reviews
+              Based on 20 Google reviews
             </p>
           </div>
 
-          {/* TRUST MESSAGE */}
           <div className="text-center sm:text-left">
             <div className="mb-4 flex items-center justify-center gap-3 sm:justify-start">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-lg font-bold text-[#4285F4]">
                 G
               </span>
-
               <span className="text-[10px] font-bold uppercase tracking-[0.23em] text-white/55">
                 Recommended by our guests
               </span>
@@ -2836,14 +2977,13 @@ useEffect(() => {
                 className="group inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-3 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:border-[#e5bd64] hover:bg-white/5"
               >
                 View All Google Reviews
-
                 <span className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
                   ↗
                 </span>
               </a>
 
               <span className="text-[10px] uppercase tracking-widest text-white/40">
-                12 guest reviews
+                20 guest reviews
               </span>
             </div>
           </div>
@@ -2859,7 +2999,7 @@ useEffect(() => {
       </div>
     </motion.div>
 
-    {/* ===================== REVIEW HEADING ===================== */}
+    {/* REVIEW HEADING */}
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -2881,7 +3021,6 @@ useEffect(() => {
         </p>
       </div>
 
-      {/* CAROUSEL CONTROLS */}
       <div className="flex items-center gap-3">
         <span className="mr-2 hidden text-[10px] font-semibold uppercase tracking-widest text-[#89938a] sm:block">
           Explore reviews
@@ -2891,12 +3030,10 @@ useEffect(() => {
           type="button"
           aria-label="Previous reviews"
           onClick={() =>
-            document
-              .getElementById("dengray-reviews-track")
-              ?.scrollBy({
-                left: -420,
-                behavior: "smooth",
-              })
+            document.getElementById("dengray-reviews-track")?.scrollBy({
+              left: -420,
+              behavior: "smooth",
+            })
           }
           className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d5dbd2] text-[#0d4825] transition-all duration-300 hover:border-[#0d4825] hover:bg-[#0d4825] hover:text-white"
         >
@@ -2907,12 +3044,10 @@ useEffect(() => {
           type="button"
           aria-label="Next reviews"
           onClick={() =>
-            document
-              .getElementById("dengray-reviews-track")
-              ?.scrollBy({
-                left: 420,
-                behavior: "smooth",
-              })
+            document.getElementById("dengray-reviews-track")?.scrollBy({
+              left: 420,
+              behavior: "smooth",
+            })
           }
           className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d5dbd2] text-[#0d4825] transition-all duration-300 hover:border-[#0d4825] hover:bg-[#0d4825] hover:text-white"
         >
@@ -2921,107 +3056,151 @@ useEffect(() => {
       </div>
     </motion.div>
 
-    {/* ===================== REVIEW CAROUSEL ===================== */}
+    {/* ALL 20 GOOGLE REVIEWS */}
     <div
       id="dengray-reviews-track"
       className="mt-9 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-8 [scrollbar-width:thin] [scrollbar-color:#c5b78f_transparent]"
     >
       {[
         {
-          name: "Bien Odhiambo",
-          initial: "B",
-          details: "New · 8 photos",
-          review:
-            "We paid for a 2 nights 3 days Masai Mara Safari from Kisumu with my fellow friends. Thank you so much Dengray Adventures for organising us this Safari.",
-          tag: "Safari from Kisumu",
-        },
-        {
-          name: "Rhi Jones",
-          initial: "R",
-          details: "New · 1 review · 5 photos",
-          review:
-            "Had an amazing experience at Lake Nakuru National Park today, Patrick our guide was fantastic and full of interesting facts about the animals. Patrick made sure we were able to take plenty of photos and stopped at a few of the viewpoints. Very good value for money, friendly and efficient. Thank you for the perfect day.",
-          tag: "Lake Nakuru Safari",
-        },
-        {
-          name: "Zetu Chicks Farm",
-          initial: "Z",
-          details: "New · Local Guide",
-          review:
-            "Kenya is well blessed with truly gems.",
-          tag: "Kenya Experiences",
-        },
-        {
-          name: "Claudia Dutch",
-          initial: "C",
-          details: "1 review",
-          review:
-            "Top tier indeed no debate.",
-          tag: "Guest Recommendation",
-        },
-        {
           name: "Dancan Omondi",
           initial: "D",
-          details: "Edited · 1 review · 5 photos",
-          review:
-            "We've just embarked from a 2 nights 3 days Masai Mara Safari. I highly recommend and appreciate DENGRAY ADVENTURES for organizing this amazing and unforgettable safari for my family.",
+          details: " ",
           tag: "Maasai Mara Safari",
-        },
-        {
-          name: "Beverlyne Adriano",
-          initial: "B",
-          details: "3 reviews",
-          review:
-            "Very jovial tour guide, helped us in explaining everything, helped at taking us good pictures and videos. He was very friendly, I recommend him to anyone who is after quality service.",
-          tag: "Friendly Tour Guide",
-        },
-        {
-          name: "Giacomo Gorghetto",
-          initial: "G",
-          details: "1 review",
-          review:
-            "Very beautiful, I stay very comfortable and I can see more animals.",
-          tag: "Wildlife Experience",
+          review: "We had a wonderful 2 nights, 3 days Maasai Mara safari. I highly recommend DENGRAY ADVENTURES for organising this amazing experience for my family.",
         },
         {
           name: "Harper Schupbach",
           initial: "H",
-          details: "6 reviews · 3 photos",
-          review:
-            "Denis was a fantastic guide for safari in Masai Mara. He was knowledgeable, kind, and focused. I highly recommend him as a guide! The guide in training, Sylvester, was awesome, too. They are a dynamic duo.",
+          details: " ",
           tag: "Knowledgeable Guide",
+          review: "Denis was knowledgeable, kind and focused. I highly recommend him as a guide! The guide in training, Sylvester, was awesome too. They are a dynamic duo.",
         },
         {
           name: "Andrea Milán",
           initial: "A",
-          details: "3 reviews · 5 photos",
-          review:
-            "We've travelled the world and the Safari with Denis is by far the most marking, beautiful, magical experience that we've ever lived. Denis shares his knowledge with passion and kindness.",
+          details: " ",
           tag: "Unforgettable Experience",
+          review: "The safari with Denis was one of the most memorable, beautiful and magical experiences we've ever had. He shares his knowledge with passion and kindness.",
+        },
+        {
+          name: "Beverlyne Adriano",
+          initial: "B",
+          details: " ",
+          tag: "Friendly Tour Guide",
+          review: "A very jovial tour guide who explained everything, helped us take good pictures and videos, and was very friendly. I recommend him to anyone looking for quality service.",
         },
         {
           name: "Antoine Obunde",
           initial: "A",
-          details: "1 review",
-          review:
-            "We just embarked from a 2 nights 3 days Masai Mara safari with DENGRAY ADVENTURES. My family had a very amazing and unforgettable experience. I highly recommend Denis who was our Safari guide.",
+          details: " ",
           tag: "Family Safari",
+          review: "We enjoyed a 2 nights, 3 days Maasai Mara safari with DENGRAY ADVENTURES. My family had an amazing experience. I highly recommend Denis, who was our safari guide.",
         },
         {
           name: "Steinert Liesel",
           initial: "S",
-          details: "4 reviews · 1 photo",
-          review:
-            "The safari was really very interesting and beautifully organised! The guide was friendly and reliable! We are happy to come back.",
+          details: " ",
           tag: "Well Organised Safari",
+          review: "The safari was really very interesting and beautifully organised! The guide was friendly and reliable. We are happy to come back.",
+        },
+        {
+          name: "Giacomo Gorghetto",
+          initial: "G",
+          details: " ",
+          tag: "Wildlife Experience",
+          review: "A very beautiful experience. I stayed very comfortably and was able to see more animals.",
+        },
+        {
+          name: "Zetu Chicks Farm",
+          initial: "Z",
+          details: "Local Guide",
+          tag: "Kenya Experiences",
+          review: "Kenya is well blessed with truly gems.",
+        },
+        {
+          name: "Claudia Dutch",
+          initial: "C",
+          details: " ",
+          tag: "Guest Recommendation",
+          review: "Top tier indeed no debate.",
+        },
+        {
+          name: "Yvonne",
+          initial: "Y",
+        //  details: "3 hours ago",
+          tag: "Land Cruiser Hire",
+          review: "Shared a review about hiring a 4x4 Land Cruiser for a Maasai Mara safari.",
+        },
+        {
+          name: "George Washington",
+          initial: "G",
+        //  details: "14 hours ago",
+          tag: "Amboseli Safari",
+          review: "Shared a wedding anniversary safari experience in Amboseli, including seeing lions resting on a rocky outcrop.",
+        },
+        {
+          name: "Tommy",
+          initial: "T",
+        //  details: "A day ago",
+          tag: "Tsavo East Safari",
+          review: "Shared an exciting Tsavo East safari experience, including seeing elephants and a male lion.",
+        },
+        {
+          name: "Emma Kayla",
+          initial: "E",
+        //  details: "A day ago",
+          tag: "Airport Transfers",
+          review: "Appreciated the Nairobi airport pickup, drop-off and comfortable transfers.",
+        },
+        {
+          name: "Luisa Pfeuffer",
+          initial: "L",
+        //  details: "A day ago",
+          tag: "Guest Experience",
+          review: "Enjoyed travelling with Denis, who did everything possible to make the trip happen.",
+        },
+        {
+          name: "Abbie Mockie",
+          initial: "A",
+        //  details: "A day ago",
+          tag: "Western Kenya Tours",
+          review: "Shared an experience exploring Kisumu, Lake Victoria, Kit Mikayi and Western Kenya.",
+        },
+        {
+          name: "Sharon Omina (Agal)",
+          initial: "S",
+        //  details: "2 days ago",
+          tag: "Value for Money",
+          review: "Appreciated the fair and competitive pricing and the good value offered.",
+        },
+        {
+          name: "Joshuah",
+          initial: "J",
+        //  details: "2 days ago",
+          tag: "Lake Nakuru Safari",
+          review: "Praised the Lake Nakuru experience, organisation, knowledgeable guides and communication.",
+        },
+        {
+          name: "Bien Odhiambo",
+          initial: "B",
+        //  details: "5 days ago",
+          tag: "Maasai Mara Safari",
+          review: "We enjoyed a 2 nights, 3 days Maasai Mara safari from Kisumu with friends. Thank you DENGRAY ADVENTURES for organising the trip.",
+        },
+        {
+          name: "Rhi Jones",
+          initial: "R",
+        //  details: "5 days ago",
+          tag: "Lake Nakuru Safari",
+          review: "An amazing Lake Nakuru experience. Patrick was knowledgeable, helped us take plenty of photos and stopped at viewpoints. Great value, friendly and efficient service.",
         },
         {
           name: "hermine_mtnr",
           initial: "H",
-          details: "3 reviews · 6 photos",
-          review:
-            "Amazing experience! The ranger was very friendly and went out of his way to accommodate our special requests. We had fantastic accommodation in Nakuru and a 7-hour stay in the national park – highly recommended! An unforgettable experience.",
+        //  details: "5 months ago",
           tag: "Lake Nakuru Experience",
+          review: "The ranger was friendly and accommodated special requests. We had fantastic accommodation in Nakuru and a 7-hour stay in the national park. Highly recommended!",
         },
       ].map((review, index) => (
         <motion.article
@@ -3031,7 +3210,7 @@ useEffect(() => {
           viewport={{ once: true, amount: 0.15 }}
           transition={{
             duration: 0.65,
-            delay: Math.min(index * 0.05, 0.35),
+            delay: Math.min(index * 0.035, 0.35),
             ease: [0.22, 1, 0.36, 1],
           }}
           whileHover={{ y: -7 }}
@@ -3108,7 +3287,7 @@ useEffect(() => {
       ))}
     </div>
 
-    {/* ===================== TRUST STATISTICS ===================== */}
+    {/* TRUST STATISTICS */}
     <motion.div
       initial="hidden"
       whileInView="visible"
@@ -3122,40 +3301,18 @@ useEffect(() => {
       className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4"
     >
       {[
-        {
-          value: "4.9/5",
-          label: "Google Rating",
-          stars: true,
-        },
-        {
-          value: "12",
-          label: "Google Reviews",
-        },
-        {
-          value: "Kisumu",
-          label: "Based in Kenya",
-        },
-        {
-          value: "Kenya",
-          label: "Safari Experiences",
-        },
+        { value: "5.0/5", label: "Google Rating", stars: true },
+        { value: "20", label: "Google Reviews" },
+        { value: "Kisumu", label: "Based in Kenya" },
+        { value: "Kenya", label: "Safari Experiences" },
       ].map((item) => (
         <motion.div
           key={item.label}
           variants={{
-            hidden: {
-              opacity: 0,
-              y: 30,
-            },
-            visible: {
-              opacity: 1,
-              y: 0,
-            },
+            hidden: { opacity: 0, y: 30 },
+            visible: { opacity: 1, y: 0 },
           }}
-          transition={{
-            duration: 0.65,
-            ease: "easeOut",
-          }}
+          transition={{ duration: 0.65, ease: "easeOut" }}
           whileHover={{ y: -5 }}
           className="rounded-[1.4rem] border border-[#e3e5dd] bg-white px-4 py-7 text-center shadow-sm transition-shadow duration-300 hover:shadow-lg sm:py-9"
         >
@@ -3176,7 +3333,7 @@ useEffect(() => {
       ))}
     </motion.div>
 
-    {/* ===================== FINAL CALL TO ACTION ===================== */}
+    {/* FINAL CALL TO ACTION */}
     <motion.div
       initial={{ opacity: 0, y: 35 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -3186,11 +3343,7 @@ useEffect(() => {
     >
       <motion.div
         animate={{ rotate: 360 }}
-        transition={{
-          duration: 40,
-          repeat: Infinity,
-          ease: "linear",
-        }}
+        transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
         className="pointer-events-none absolute -right-16 -top-28 h-64 w-64 rounded-full border border-[#0d4825]/10"
       />
 
@@ -3218,10 +3371,7 @@ useEffect(() => {
             className="inline-flex items-center justify-center gap-3 rounded-full bg-[#0d4825] px-8 py-4 text-[10px] font-bold uppercase tracking-[0.16em] text-white shadow-lg shadow-[#0d4825]/15 transition-colors hover:bg-[#082d19]"
           >
             Share Your Experience
-
-            <span className="text-[#e5bd64]">
-              ↗
-            </span>
+            <span className="text-[#e5bd64]">↗</span>
           </motion.a>
 
           <motion.a
@@ -3379,3 +3529,9 @@ useEffect(() => {
 }
 
 export default Home;
+
+
+
+
+
+
